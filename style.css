@@ -1,0 +1,1341 @@
+@charset "UTF-8";
+/* COTORI */
+body {
+  color: #696969;
+  font-family: sans-serif;
+}
+.container-fluid {
+  padding: 0;
+}
+section {
+  margin-bottom: 8.5rem;
+}
+a {
+  text-decoration: none;
+  color: #696969;
+}
+footer {
+  background-color: #add8e6;
+}
+/*text*/
+h2 {
+  font-family: "Poppins", "Noto Sans JP";
+  font-weight: 600;
+  text-align: center;
+  font-size: 48px;
+}
+h3 {
+  font-family: "Poppins", "Noto Sans JP";
+  text-align: left;
+  font-size: 24px;
+  color: #696969;
+  line-height: 150%;
+}
+h4 {
+  font-family: "Poppins", "Noto Sans JP";
+  font-weight: 600;
+  text-align: center;
+  font-size: 24px;
+  color: #8a9a5b;
+  line-height: 150%;
+}
+h5 {
+  font-size: 16px;
+  font-weight: bold;
+}
+p {
+  margin: 0;
+  font-family: "Noto Sans JP";
+  text-align: left;
+  font-size: 16px;
+  color: #696969;
+  line-height: 160%;
+  letter-spacing: 0.05em;
+}
+footer h1 {
+  font-family: "Poppins", "Noto Sans JP";
+  font-weight: 600;
+  text-align: left;
+  font-size: 36px;
+}
+footer h2 {
+  font-family: "Poppins", "Noto Sans JP";
+  font-weight: 600;
+  text-align: left;
+  font-size: 32px;
+}
+footer p a {
+  margin: 0;
+  font-family: "Noto Sans JP";
+  text-align: left;
+  font-size: 16px;
+  color: #696969;
+  line-height: 160%;
+  letter-spacing: 0.05em;
+}
+footer a {
+  margin: 0;
+  font-family: "Noto Sans JP";
+  text-align: left;
+  font-size: 16px;
+  color: #696969;
+  line-height: 160%;
+  letter-spacing: 0.05em;
+}
+@media screen and (max-width: 540px) {
+  /*mb*/
+  p {
+    font-size: 14px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  section {
+    margin-bottom: 5rem;
+  }
+}
+/*header*/
+
+/*pc*/
+nav {
+  background-color: #f3eed1;
+  height: 100px;
+}
+.nav-link {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+
+  padding: 0;
+}
+.navbar {
+  padding: 0%;
+  z-index: 900;
+  width: 100%;
+  position: fixed;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  padding: 0 20px;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+  padding-right: 0;
+  padding-left: 0;
+}
+nav .button {
+  margin: auto;
+}
+.gr {
+  background-color: #8a9a5b;
+  width: 248px;
+  display: flex;
+  justify-content: center;
+}
+.tell {
+  display: flex;
+  color: #fff;
+  font-size: 20px;
+}
+.tell p {
+  margin-left: 10px;
+  color: #fff;
+  font-size: 20px;
+}
+
+/*mb*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.headermb {
+  width: 100%;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: #f3eed1;
+}
+.headermb__inner {
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: inherit;
+  position: relative;
+}
+.headermb__title {
+  z-index: 9999;
+}
+.headermb__title a {
+  text-decoration: none;
+}
+.headermb__title img {
+  width: 40px;
+  height: auto;
+  margin-top: 10px;
+}
+.headermb__nav {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 70%;
+  height: 100vh;
+  transform: translateX(100%);
+  background: linear-gradient(#f3eed1, #fff);
+  transition: ease 0.4s;
+  z-index: 999;
+  justify-content: center;
+}
+@media screen and (max-width: 540px) {
+  /* mb */
+  .headermb__nav {
+    width: 100%;
+    justify-content: center;
+  }
+  .headermb-contact .text_box {
+    display: none;
+  }
+}
+.headermb__nav ul {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.headermb__nav-items {
+  padding-top: 120px;
+  width: 100%;
+}
+.headermb__nav-item {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+  list-style: none;
+}
+.headermb__nav-item a {
+  color: #696969;
+  display: flex;
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 400;
+  font-size: 16px;
+  border-bottom: solid 1px #696969;
+  padding-bottom: 15px;
+}
+.headermb__nav-item:last-child a {
+  margin-bottom: 0;
+}
+.headermb__inner {
+  padding-right: 0;
+}
+.headermb_box {
+  height: 60px;
+  width: 60px;
+  background-color: #8a9a5b;
+}
+.headermb-contact {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 70px;
+}
+
+.headermb-contact img {
+  width: 108px;
+  margin: 10px auto;
+}
+.headermb-contact button {
+  background-color: #8a9a5b;
+  border: none;
+  border-radius: 10px;
+}
+.headermb-contact button p {
+  margin: 10px 30px;
+  text-align: center;
+  color: #fff;
+  font-size: 20px;
+}
+.headermb-contact p {
+  text-align: center;
+}
+.mb_hamburger {
+  display: flex;
+  z-index: 9999;
+  align-items: center;
+}
+.mb_tel {
+  display: flex;
+  align-items: center;
+  border: none;
+  background-color: #f3eed1;
+}
+.mb_tel a,
+.mb_tel svg {
+  color: #8a9a5b;
+}
+
+.hamburger {
+  background-color: transparent;
+  border-color: transparent;
+  z-index: 9999;
+  cursor: pointer;
+  height: 60px;
+  margin: 0 10px;
+}
+.hamburger span {
+  width: 24px;
+  height: 3px;
+  background-color: #f3eed1;
+  position: relative;
+  transition: ease 0.4s;
+  display: block;
+  border-radius: 5px;
+}
+.hamburger span:nth-child(1) {
+  top: 0;
+}
+.hamburger span:nth-child(2) {
+  margin: 8px 0;
+}
+.hamburger span:nth-child(3) {
+  top: 0;
+}
+.headermb__nav.active {
+  transform: translateX(0);
+}
+.hamburger.active span:nth-child(1) {
+  top: 9px;
+  transform: rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  top: -13px;
+  transform: rotate(-45deg);
+}
+
+/*FV*/
+.FV {
+  background-image: url(./images/cotori/FV.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center bottom;
+  padding-top: 100px;
+}
+
+.FV .container {
+  display: flex;
+  justify-content: center;
+  height: 840px;
+}
+.FV .row {
+  display: flex;
+  align-items: center;
+}
+.FV .fv {
+  align-items: center;
+  text-align: center;
+}
+.FV .col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.7);
+  max-width: 480px;
+  min-width: 350px;
+  height: 390px;
+}
+.FV img {
+  width: 150px;
+  padding-bottom: 30px;
+}
+.FV h2 {
+  font-size: 30px;
+  line-height: 1.5;
+}
+.fv {
+  margin: 0 26px;
+}
+@media screen and (max-width: 1280px) {
+  /*tab*/
+  .FV {
+    padding-top: 60px;
+  }
+  .FV .container {
+    height: 600px;
+  }
+  .FV .col {
+    min-width: 250px;
+    height: 260px;
+  }
+  .FV h2 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  .FV img {
+    width: 100px;
+  }
+}
+@media screen and (max-width: 540px) {
+  /*mb */
+  .FV {
+    background-image: url(./images/cotori/mb\ _FV.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    padding-top: 60px;
+  }
+  .FV .container {
+    height: 100vh;
+  }
+}
+/*ことりの想い*/
+.vision {
+  margin-bottom: 70px;
+}
+.vision h2 {
+  text-align: left;
+  margin-bottom: 60px;
+}
+.vision .row {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+.vision .text {
+  max-width: 573px;
+  flex-direction: column;
+  padding: 20px 0;
+}
+.vision .text p {
+  line-height: 180%;
+}
+.vision .v_pc_img {
+  display: flex;
+  align-items: end;
+  width: auto;
+  height: 280px;
+  margin-top: auto;
+  margin-left: 60px;
+  padding: 0;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+.vision .v_mb_img {
+  display: none;
+}
+.vision span {
+  border-bottom: solid 1px #696969;
+}
+@media screen and (max-width: 1280px) {
+  /*mb */
+  .vision h2 {
+    text-align: center;
+  }
+  .vision .v_pc_img {
+    display: none;
+  }
+  .vision .v_mb_img {
+    display: block;
+    margin-left: 0;
+    height: 250px;
+    margin: auto;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+}
+/*ことりとは*/
+.about {
+  margin-bottom: 0;
+  padding-bottom: 8.5rem;
+  background-image: url(./images/cotori/about_bg2.png),
+    url(./images/cotori/about_bg1.png);
+  background-repeat: no-repeat;
+  background-size: 427px, 483px;
+  background-position: left 0 top 0px, right 0 bottom 0;
+}
+.about h2 {
+  margin-bottom: 30px;
+  padding-top: 50px;
+}
+.about h4 {
+  margin-bottom: 30px;
+}
+.about p {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 45px;
+}
+.about .row {
+  justify-content: space-around;
+}
+.about .box {
+  text-align: center;
+  width: 510px;
+  height: 510px;
+  border: solid 2px #8a9a5b;
+  border-radius: 50%;
+  padding: 0 64px;
+  margin-bottom: 10px;
+}
+.about .box p {
+  padding-bottom: 90px;
+  line-height: 150%;
+  padding: 0 28px;
+}
+.about img {
+  width: 63px;
+  margin: 55px auto 30px;
+}
+@media screen and (max-width: 539px) {
+  /*mb*/
+  .about {
+    background-image: url(./images/cotori/about_bg2.png),
+      url(./images/cotori/about_bg1.png);
+    background-repeat: no-repeat;
+    background-size: 220px, 270px;
+    background-position: left 0 top 100px, right 0 bottom 0;
+  }
+  .about .box {
+    width: auto;
+    height: auto;
+    border: none;
+    border-radius: 0;
+    padding: 120px 0;
+    margin: 0;
+    background-image: url(./images/cotori/mb_program_circle.png),
+      url(./images/cotori/mb_program_circle.png);
+    background-repeat: no-repeat, no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+  .about img {
+    margin: 0 auto 30px;
+  }
+  .about .box p {
+    padding-bottom: 0px;
+    line-height: 150%;
+    padding: 0 28px;
+  }
+  .about p {
+    margin-bottom: 0;
+  }
+}
+
+/*ことりの特徴*/
+.feature .row {
+  margin: 0 6rem;
+}
+.feature .content {
+  display: flex;
+  align-items: center;
+}
+.feature h3 {
+  font-size: 23px;
+  display: inline-block;
+  border-bottom: solid 1px #696969;
+  margin-bottom: 0;
+}
+.feature h4 {
+  display: block;
+  font-size: 48px;
+}
+.feature .text {
+  margin-top: 50px;
+  padding-left: 52px;
+  background-image: url(./images/cotori/feature_circle.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: contain;
+}
+.feature p {
+  margin-left: 26px;
+}
+@media screen and (max-width: 1280px) {
+  /*mb*/
+  .feature .container {
+    padding: 0;
+  }
+
+  .feature .text {
+    padding: 0;
+  }
+  .feature h3 {
+    font-size: 16px;
+    margin: 0 10px;
+  }
+  .feature .content {
+    padding: 0 10px;
+  }
+
+  @media screen and (max-width: 539px) {
+    .feature .row {
+      margin: 0;
+    }
+    .feature p {
+      font-size: 12px;
+    }
+  }
+}
+/*利用例*/
+.example {
+  background-image: url(./images/cotori/pc_example_bg1.png),
+    url(./images/cotori/pc_example_bg2.png),
+    url(./images/cotori/pc_example_bg3.png);
+  background-repeat: no-repeat;
+  background-size: 700px, 600px, 800px;
+  background-position: right 0px top 0px, left 0px top 650px,
+    right 0px bottom 350px;
+}
+
+.example .row {
+  background-image: url(./images/cotori/example1.png),
+    url(./images/cotori/example2.png), url(./images/cotori/example3.png),
+    url(./images/cotori/example4.png);
+  background-repeat: no-repeat;
+  background-size: 320px;
+  background-position: left 130px top 0px, right 130px top 400px,
+    left 130px bottom 550px, right 130px bottom 150px;
+  flex-direction: column;
+  margin-bottom: 10px;
+  padding-top: 40px;
+}
+.example h2 {
+  margin-bottom: 40px;
+}
+.example h3 {
+  color: #8a9a5b;
+  font-size: 36px;
+}
+.example h4 {
+  color: #696969;
+  text-align: start;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+.example .text {
+  margin-bottom: 130px;
+}
+.example .text p {
+  max-width: 530px;
+  border-bottom: solid 3px #f3eed1;
+  padding-bottom: 16px;
+}
+.text_right {
+  display: flex;
+  justify-content: end;
+  padding-right: 15%;
+}
+.text_left {
+  display: flex;
+  justify-content: start;
+  padding-left: 15%;
+}
+.example .box {
+  display: flex;
+  justify-content: center;
+}
+.example .cotori {
+  margin: auto;
+  width: 90px;
+}
+.end_text {
+  background-color: rgba(138, 154, 91, 0.3);
+  border-radius: 40px;
+  max-width: 855px;
+  padding: 55px 169px;
+}
+.example .mb_img {
+  display: none;
+}
+@media screen and (max-width: 1390px) {
+  .text_right {
+    padding-right: 8%;
+  }
+  .text_left {
+    padding-left: 8%;
+  }
+}
+@media screen and (max-width: 1280px) {
+  .example {
+    background-image: url(./images/cotori/mb_example_bg1.png),
+      url(./images/cotori/mb_example_bg2.png),
+      url(./images/cotori/mb_example_bg3.png),
+      url(./images/cotori/mb_example_bg4.png);
+    background-repeat: no-repeat;
+    background-size: 50%, 55%, 50%, 60%;
+    background-position: right 0px top 4%, left 0px top 27%,
+      right 0px bottom 45%, left 0px bottom 25%;
+  }
+  .example h3,
+  .example h4 {
+    text-align: center;
+  }
+  .example .text {
+    align-items: center;
+    text-align: center;
+  }
+  .example .text p {
+    max-width: 600px;
+  }
+  .example .row {
+    background-image: none;
+  }
+  .example .mb_img {
+    display: block;
+    width: 250px;
+    margin: auto;
+  }
+  .text_right {
+    padding: 12px;
+    justify-content: center;
+  }
+  .text_left {
+    padding: 12px;
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 767px) {
+  .example {
+    background-image: url(./images/cotori/mb_example_bg1.png),
+      url(./images/cotori/mb_example_bg2.png),
+      url(./images/cotori/mb_example_bg3.png),
+      url(./images/cotori/mb_example_bg4.png);
+    background-repeat: no-repeat;
+    background-size: 50%, 55%, 50%, 60%;
+    background-position: right 0px top 4%, left 0px top 27%,
+      right 0px bottom 45%, left 0px bottom 25%;
+  }
+  .example .cotori {
+    width: 50px;
+  }
+
+  .end_text {
+    border-radius: 10px;
+    padding: 20px 30px;
+    margin: 0 40px;
+  }
+  .example h2 {
+    margin-bottom: 0;
+  }
+  .example h4 {
+    font-size: 20px;
+  }
+  .example .mb_img {
+    width: 130px;
+    margin: auto;
+  }
+  .example .text {
+    margin-bottom: 40px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .end_text {
+    border-radius: 10px;
+    padding: 20px 16px;
+    margin: 0;
+  }
+}
+/*プログラム*/
+.program {
+  margin-bottom: 0;
+  padding-bottom: 120px;
+}
+.program .container {
+  height: 860px;
+  display: flex;
+  align-items: center;
+  padding-top: 120px;
+  margin-bottom: 200px;
+}
+.program .row {
+  align-items: center;
+  margin-left: 10%;
+}
+.program .box {
+  width: auto;
+  padding-top: 60px;
+}
+.program .text {
+  margin-bottom: 20px;
+  max-width: 530px;
+}
+.program h2 {
+  text-align: left;
+  margin-bottom: 40px;
+}
+.program h4 {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.plans {
+  position: absolute;
+  left: 50%;
+  width: auto;
+  background-image: url(./images/cotori/pc_program_circle.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top 0 right -130%;
+}
+.plan {
+  display: flex;
+  align-items: center;
+  margin: 40px 0;
+}
+.time {
+  color: #fff;
+  background-color: #8a9a5b;
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  line-height: 60px;
+  border-radius: 50%;
+}
+.t1 .todo,
+.t7 .todo {
+  width: 180px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.t2 .todo,
+.t3 .todo,
+.t4 .todo,
+.t5 .todo,
+.t6 .todo {
+  max-width: 280px;
+  min-width: 200px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.t2,
+.t6 {
+  margin-left: 110px;
+}
+.t3,
+.t5 {
+  margin-left: 170px;
+}
+.t4 {
+  margin-left: 190px;
+}
+.program img {
+  position: absolute;
+  z-index: 1;
+  width: 60%;
+}
+.todo {
+  position: relative;
+  margin-left: 50px;
+  color: #696969;
+  font-size: 16px;
+  background: #f3eed1;
+  border-radius: 20px;
+}
+
+.todo:before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -25px;
+  margin-top: -15px;
+  border: 15px solid transparent;
+  border-right: 20px solid #f3eed1;
+}
+
+.todo p {
+  text-align: center;
+  padding: 0;
+}
+
+@media screen and (max-width: 1280px) {
+  .program .container {
+    margin-bottom: 0;
+    padding-bottom: 120px;
+    background-image: none;
+  }
+  .program h2,
+  .program h4 {
+    text-align: center;
+  }
+  .program .container {
+    height: auto;
+    padding-top: 0;
+    margin-bottom: 0;
+  }
+  .program .row {
+    justify-content: center;
+    margin-left: 0;
+    width: 100%;
+  }
+  .program .text {
+    margin-bottom: 20px;
+    max-width: 800px;
+  }
+  .program .box {
+    position: static;
+    padding-top: 0;
+  }
+  .plans {
+    background-image: url(./images/cotori/pc_program_circle.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom 0 left -340px;
+    position: static;
+    width: auto;
+    padding-left: 180px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .program .container {
+    padding: 0;
+    margin-bottom: 5rem;
+  }
+
+  .program h4 {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .program span {
+    display: none;
+  }
+  .program .container {
+    padding-top: 0px;
+    margin-bottom: 0px;
+  }
+  .program .text {
+    margin-bottom: 30px;
+  }
+  .plans {
+    margin-top: 20px;
+    width: auto;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: none;
+    background-position: bottom 0 left -340px;
+    background: linear-gradient(
+      90deg,
+      transparent 60px,
+      #f3eed1 60px,
+      #f3eed1 62px,
+      transparent 62px
+    );
+    padding: 0 32px;
+  }
+
+  .program .box {
+    width: auto;
+  }
+  .program img {
+    display: none;
+  }
+  .t1 .todo,
+  .t7 .todo {
+    width: 200px;
+  }
+  .todo {
+    margin: 0;
+    margin-left: 2rem;
+  }
+  .todo span {
+    font-size: 12px;
+  }
+  .t1,
+  .t2,
+  .t3,
+  .t4,
+  .t5,
+  .t6,
+  .t7 {
+    margin: 0px;
+  }
+}
+
+/*販売リンク*/
+
+.market_pc {
+  width: 500px;
+  padding-top: 30px;
+  position: absolute;
+}
+.market_mb {
+  padding: 30px 0;
+  margin: auto;
+  display: none;
+}
+.market .box {
+  display: flex;
+  justify-content: end;
+  padding-top: 70px;
+}
+.market h4 {
+  color: #696969;
+}
+.market .text {
+  text-align: end;
+  padding: 45px 100px 30px 300px;
+  background-color: rgba(138, 154, 91, 0.3);
+  border-radius: 10px;
+}
+.market .text .p {
+  line-height: 150%;
+  max-width: 650px;
+}
+.market button {
+  background-color: #f3eed1;
+  border-radius: 50px;
+  border: none;
+  width: 250px;
+  text-align: center;
+}
+.market button p {
+  text-align: center;
+  padding: 8px 48px;
+}
+@media screen and (min-width: 1281px) and (max-width: 1399px) {
+  .market .text {
+    padding: 45px 100px 30px 350px;
+    margin-left: 200px;
+  }
+  .market button {
+    margin: 20px 0;
+  }
+}
+@media screen and (max-width: 1280px) {
+  .market_pc {
+    display: none;
+  }
+  .market_mb {
+    display: block;
+  }
+  .market .text {
+    padding: 0 80px;
+    text-align: center;
+  }
+  .market button {
+    margin: 30px 0;
+  }
+  .market .box {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 540px) {
+  .market .text {
+    padding: 0 15px;
+    text-align: center;
+  }
+}
+/*利用までの流れ*/
+.use .row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 40px 0;
+}
+.use .task {
+  background-color: #f3eed1;
+  border-radius: 98.5px;
+  padding: 3rem 4rem;
+  margin: 0 12px;
+  width: 12rem;
+  height: 12rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.use h2 {
+  margin: 0;
+}
+.use .task h3 {
+  font-size: 24px;
+  color: #8a9a5b;
+  text-align: center;
+}
+.use .task h4 {
+  font-size: 24px;
+  color: #696969;
+  white-space: nowrap;
+  text-align: center;
+}
+.use p {
+  margin-left: 104px;
+}
+.deta_box {
+  text-align: center;
+}
+@media screen and (max-width: 768px) {
+  .use .task h3 {
+    font-weight: 300;
+  }
+  .use .task h4 {
+    font-size: 20px;
+  }
+  .use p {
+    margin-left: 0;
+  }
+  .use .task {
+    margin: 10px auto;
+  }
+  .use .container .row {
+    flex-direction: column;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1280px) {
+  .use .task {
+    width: 128px;
+    height: 128px;
+    margin: 0 5px;
+  }
+
+  .use .task h4 {
+    font-size: 18px;
+  }
+  .use .task h3 {
+    font-size: 18px;
+  }
+  .use p {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+/*といあわせ*/
+.contact {
+  margin-bottom: 0;
+  padding-bottom: 120px;
+  background-image: url(./images/cotori/pc_contact_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.contact .row {
+  justify-content: center;
+}
+.text_box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.details {
+  display: flex;
+  justify-content: center;
+}
+.contact img {
+  width: 164px;
+  margin: auto;
+  padding-bottom: 30px;
+}
+.contact h3 {
+  font-weight: bold;
+}
+.contact button {
+  background-color: #8a9a5b;
+  border-radius: 10px;
+  border: none;
+  width: 280px;
+  height: 60px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+.contact button p {
+  padding: 0;
+  color: #fff;
+  font-size: 24px;
+  text-align: center;
+}
+.contact .deta p {
+  text-align: center;
+}
+
+@media screen and (max-width: 1280px) {
+  .contact h3 {
+    font-size: 20px;
+  }
+  .details {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+  }
+  .text_box {
+    justify-content: center;
+    align-items: start;
+  }
+}
+@media screen and (max-width: 540px) {
+  .contact {
+    background-image: url(./images/cotori/mb_contact_bg.png);
+    padding-bottom: 60px;
+  }
+  .contact h3 {
+    text-align: center;
+  }
+  .contact p {
+    text-align: center;
+  }
+  .contact .row {
+    flex-direction: column;
+  }
+  .contact .deta {
+    margin: auto;
+  }
+  .contact img {
+    width: 150px;
+  }
+  .contact button {
+    margin: 8px 0;
+  }
+  .text_box {
+    margin-bottom: 50px;
+    align-items: center;
+  }
+  .deta_box {
+    display: flex;
+    flex-direction: column;
+  }
+}
+/* フッター */
+footer {
+  padding-top: 20px;
+}
+footer p {
+  font-weight: 600;
+}
+footer h1 {
+  margin-bottom: 30px;
+}
+footer .container .row {
+  display: flex;
+  margin: 0;
+  padding: 80px 0;
+  justify-content: space-between;
+  margin: 0 180px 0 180px;
+}
+footer .box {
+  width: auto;
+}
+.footer_tell,
+.headermb-tell {
+  pointer-events: none;
+}
+.footer_logo {
+  width: 196px;
+  height: 271px;
+}
+.company {
+  display: flex;
+  flex-direction: row;
+}
+.gorilla {
+  display: flex;
+  flex-direction: row;
+}
+.gorilla img {
+  width: 32px;
+}
+.gorillainfo,
+.cotoriinfo {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  justify-content: space-between;
+}
+.gorillainfo a,
+.cotoriinfo a {
+  display: flex;
+}
+footer svg {
+  margin: 0 10px;
+}
+.cotori {
+  display: flex;
+  flex-direction: row;
+}
+.divider {
+  width: 1px;
+  background-color: #696969;
+  margin: 0 20px;
+}
+.copyright {
+  text-align: center;
+}
+.bi-envelope {
+  margin: 0;
+  margin-right: 10px;
+}
+
+@media screen and (max-width: 1390px) {
+  footer .container .row {
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+  }
+  footer h1 {
+    font-size: 28px;
+  }
+
+  .footer_logo {
+    margin: 50px;
+    margin-left: 0;
+    width: 120px;
+    height: auto;
+  }
+  footer h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: 20px;
+  }
+  footer p {
+    font-size: 12px;
+  }
+  .gorillainfo,
+  .cotoriinfo {
+    height: 170px;
+  }
+  .divider {
+    width: 1px;
+    background-color: #696969;
+    margin: 0 12px;
+  }
+}
+@media screen and (max-width: 540px) {
+  .footer_tell,
+  .headermb-tell {
+    pointer-events: auto;
+  }
+  footer .container .row {
+    flex-direction: column-reverse;
+  }
+
+  .company {
+    flex-direction: column;
+  }
+
+  .divider {
+    width: auto;
+    height: 1px;
+    background-color: #696969;
+    margin: 40px 0;
+  }
+  footer h1 {
+    text-align: center;
+  }
+  footer .footer_logo {
+    margin: 50px auto;
+  }
+  
+}
+/* .gorilla */

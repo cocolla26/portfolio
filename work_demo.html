@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Salon Project | maki yamashita</title>
+    <!-- Bootstrap 5.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation (Compact) -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white bg-opacity-90">
+        <div class="container flex-column">
+            <a class="navbar-brand" href="index.html">maki yamashita</a>
+            <button class="navbar-toggler border-0 my-1" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarText">
+                <span class="navbar-toggler-icon" style="width: 1em; height: 1em;"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarText">
+                <ul class="navbar-nav text-center align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="web.html">Web</a></li>
+                    <li class="nav-item"><a class="nav-link" href="handmade.html">Handmade</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="index.html#contact" class="btn btn-custom btn-sm">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Page Header (Standardized FV) -->
+    <section class="fv-section">
+        <div class="container-md text-center">
+            <h1 class="display-5 mb-2 font-serif text-dark fw-bold">Beauty Salon Project</h1>
+            <p class="font-hand text-custom h5">A sanctuary for the weekend</p>
+            <div class="mx-auto bg-custom mt-4"
+                style="width: 40px; height: 2px; background-color: var(--accent-color);"></div>
+        </div>
+    </section>
+
+    <main class="pb-5">
+        <div class="container-md">
+            <!-- Project Info Grid -->
+            <div class="row mb-5 pb-5 border-bottom">
+                <div class="col-md-8 mx-auto">
+                    <div class="row g-4 text-center text-md-start">
+                        <div class="col-md-4">
+                            <h5 class="font-serif fw-bold h6 text-muted mb-2">CLIENT</h5>
+                            <p class="small">Demo Project</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="font-serif fw-bold h6 text-muted mb-2">ROLE</h5>
+                            <p class="small">Design / Coding</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="font-serif fw-bold h6 text-muted mb-2">URL</h5>
+                            <p class="small"><a href="#" class="text-custom text-decoration-none">View Demo</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="row justify-content-center g-5">
+                <div class="col-lg-8">
+                    <section class="mb-5">
+                        <h2 class="h4 font-serif fw-bold mb-4 text-dark"><span class="marker">Concept</span></h2>
+                        <p class="text-secondary leading-loose">
+                            20代〜30代の働く女性をターゲットにした、プライベートサロンのデモサイトです。<br><br>
+                            「週末の隠れ家」をコンセプトに、都会の喧騒を忘れさせる落ち着いたトーンでまとめました。
+                            予約へのハードルを下げるため、ファーストビューから予約ボタンまでの導線を短くしつつ、
+                            決して押し売り感が出ないよう、余白と写真を多用して信頼感を醸成しています。
+                        </p>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="h4 font-serif fw-bold mb-4 text-dark"><span class="marker">Points</span></h2>
+                        <ul class="list-unstyled text-secondary">
+                            <li class="mb-4">
+                                <h5 class="h6 fw-bold text-dark mb-2">1. 信頼感のあるカラーパレット</h5>
+                                <p class="small">落ち着いたグレージュとダークブラウンを基調にし、高級感と親しみやすさのバランスをとりました。</p>
+                            </li>
+                            <li class="mb-4">
+                                <h5 class="h6 fw-bold text-dark mb-2">2. メニューの見やすさ</h5>
+                                <p class="small">複雑になりがちな料金表をシンプルに整理し、オプションメニューも直感的に理解できるレイアウトにしました。</p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Mockup Images -->
+                    <section class="mb-5 text-center">
+                        <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?q=80&w=2070&auto=format&fit=crop"
+                            class="img-fluid shadow-sm rounded-4 w-100" alt="Mockup">
+                    </section>
+                </div>
+            </div>
+
+            <!-- Back Button -->
+            <div class="text-center mt-5">
+                <a href="web.html" class="btn btn-custom px-4">Works一覧に戻る</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-5 bg-light">
+        <div class="container-md">
+            <div class="text-center pt-4">
+                <p class="font-hand h5 mb-2">Thank you</p>
+                <p class="text-muted small mb-0">&copy; 2026 maki yamashita</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

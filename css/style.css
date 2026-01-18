@@ -1,0 +1,284 @@
+/* 
+  Theme: Refined Portfolio with Hand-Drawn Warmth
+  Compatibility: Bootstrap 5.3
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Maru+Gothic:wght@300;400;700&family=Caveat:wght@400;700&display=swap');
+
+:root {
+    /* Colors */
+    --bg-color: #FDFBF8;
+    /* Slightly warmer white */
+    --text-main: #4A4A4A;
+    /* Softer black */
+    --text-muted: #7E7E7E;
+    --accent-color: #D4A373;
+    --accent-light: #FAE1D2;
+    /* For marker effect */
+
+    /* Fonts */
+    --font-serif: 'Shippori Mincho', serif;
+    --font-sans: 'Zen Maru Gothic', sans-serif;
+    --font-hand: 'Caveat', cursive;
+    /* Hand-drawn feel */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--text-main);
+    background-color: var(--bg-color);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+/* Marker Highlight Effect */
+.font-hand {
+    font-family: var(--font-hand) !important;
+}
+
+.font-serif {
+    font-family: var(--font-serif) !important;
+}
+
+.section-title {
+    font-size: 3rem;
+    color: var(--accent-color);
+    font-family: var(--font-hand);
+    transform: rotate(-2deg);
+    /* Slight tilt */
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+/* Marker Highlight Effect */
+.marker {
+    background: linear-gradient(transparent 60%, var(--accent-light) 60%);
+    display: inline;
+    padding: 0 0.2em;
+}
+
+/* Standard Images */
+.img-fluid {
+    border-radius: 4px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+/* Navbar - Compact & Robust Style */
+.navbar {
+    padding-top: 0.8rem !important;
+    padding-bottom: 0.8rem !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 !important;
+}
+
+.navbar-brand {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    letter-spacing: 0.1em;
+    margin: 0 !important;
+    /* Reset centering */
+}
+
+.nav-link {
+    font-family: var(--font-hand);
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    padding: 0.4rem 1.2rem !important;
+}
+
+/* Ensure container inside navbar doesn't overflow */
+.navbar .container {
+    max-width: 100%;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    overflow: visible;
+}
+
+/* Buttons */
+.btn-custom {
+    font-family: var(--font-hand);
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--text-main);
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    /* Hand-drawn look border */
+    padding: 0.3rem 1.8rem;
+    font-size: 1.2rem;
+    /* Adjust for Caveat style */
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: var(--accent-light);
+    border-color: var(--accent-color);
+    color: var(--text-main);
+    transform: translateY(-2px);
+}
+
+.bg-overlay {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+
+/* Standard FV Heights & Navbar Offsets */
+.fv-section {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 130px;
+    /* Offset for fixed navbar */
+    padding-bottom: 70px;
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.fv-full {
+    height: 100vh;
+    min-height: 650px;
+}
+
+@media (max-width: 991px) {
+    .fv-section {
+        min-height: 100svh !important;
+        min-height: 100dvh !important;
+        padding-top: 140px;
+        /* More offset for mobile */
+    }
+
+    .fv-full {
+        height: 100svh !important;
+        height: 100dvh !important;
+    }
+}
+
+.transition-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transition-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Soft Neumorphism UI */
+.soft-card {
+    background: var(--bg-color);
+    border-radius: 0;
+    box-shadow: 12px 12px 24px #efedea, -12px -12px 24px #ffffff;
+    padding: 2rem;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 767px) {
+    .soft-card {
+        padding: 1.2rem;
+    }
+
+    /* General section padding adjustment for mobile */
+    section {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    .p-5 {
+        padding: 1.5rem !important;
+        /* Reduce excessive padding on mobile cards */
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .mockup-pc,
+    .mockup-mb {
+        height: 300px !important;
+        object-fit: cover;
+        object-position: top;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .mockup-pc,
+    .mockup-mb {
+        height: 400px !important;
+        object-fit: cover;
+        object-position: top;
+    }
+}
+
+/* Artistic Random Offsets (Desktop Only) */
+@media (min-width: 992px) {
+
+    /* Safe Stagger Offsets (Using padding instead of transform) */
+    .stagger-sm {
+        padding-top: 30px !important;
+    }
+
+    .stagger-md {
+        padding-top: 60px !important;
+    }
+
+    .stagger-lg {
+        padding-top: 90px !important;
+    }
+}
+
+/* Aspect Ratios */
+.aspect-square {
+    aspect-ratio: 1 / 1;
+}
+
+.aspect-landscape {
+    aspect-ratio: 4 / 3;
+}
+
+.aspect-portrait {
+    aspect-ratio: 3 / 4;
+}
+
+.soft-card img {
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Fix navbar expand behavior */
+.navbar-collapse {
+    width: 100%;
+}

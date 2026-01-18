@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="jp">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cotori</title>
+  <link rel="icon" href="images/cotori/favicon.png">
+
+  <!--font-->
+  <!--poppins-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!--notosansjp-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <!--bootstrap5.3-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous" />
+  <!--reset.css-->
+  <link rel="stylesheet" href="reset.css" />
+  <!--style.css-->
+  <link rel="stylesheet" href="style.css" />
+  <!--jQery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</head>
+
+<body>
+  <!--pcnav-->
+  <header class="headerpc d-none d-lg-block">
+    <nav class="navbar navbar-expand-lg bg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="https://kingkong.okinawa/index.html">
+          <img src="./images/cotori/kingkong_logo.png" alt="キングコング" width="60" height="auto"
+            class="d-inline-block align-text-top" style="margin: 8px 0 0 52px; z-index: 999" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="https://kingkong.okinawa/index.html">ホーム</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://kingkong.okinawa/profile.html">法人概要</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://kingkong.okinawa/gorilla.html">GoRiLla</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Cotori</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://kingkong.okinawa/seminar.html">イベント</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">お問い合わせ</a>
+            </li>
+            <li class="nav-item gr">
+              <div class="tell">
+                <img style="width: 30px; height: 30px" src="./images/cotori/tell_icon.png" alt="電話番号" />
+                <p>098-988-8348</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!--mbnav-->
+  <header class="headermb d-lg-none" id="js-header">
+    <div class="headermb__inner">
+      <h1 class="headermb__title p-header-title">
+        <a class="navbar-brand" href="https://kingkong.okinawa/index.html">
+          <img src="./images/cotori/kingkong_logo.png" alt="キングコング" class="d-inline-block align-text-top" />
+        </a>
+      </h1>
+      <!--ハンバーガーの中身-->
+      <nav class="headermb__nav nav" id="js-nav">
+        <ul class="headermb__nav-items">
+          <li class="headermb__nav-item">
+            <a class="nav-link" href="https://kingkong.okinawa/index.html">ホーム</a>
+          </li>
+          <li class="headermb__nav-item">
+            <a class="nav-link" href="https://kingkong.okinawa/profile.html">法人概要</a>
+          </li>
+          <li class="headermb__nav-item">
+            <a class="nav-link" href="https://kingkong.okinawa/gorilla.html">GoRiLla</a>
+          </li>
+          <li class="headermb__nav-item">
+            <a class="nav-link" href="#">Cotori</a>
+          </li>
+          <li class="headermb__nav-item">
+            <a class="nav-link" href="https://kingkong.okinawa/seminar.html">イベント</a>
+
+          </li>
+        </ul>
+
+        <div class="headermb-contact">
+          <div class="text_box">
+            <h3>見学・体験を希望される方へ</h3>
+            <p>
+              ご希望に応じて相談いたしますので<br>まずはお気軽にお問い合わせください
+            </p>
+          </div>
+          <img src="images/cotori/cotori_logo.png" alt="ことり">
+          <button><a class="headermb-tell" href="tel:090-988-8348">
+              <p>090-988-8348</p>
+            </a></button>
+          <p>受付時間 08:30~17:30</p>
+          <button><a href="king.cotori8348@gmail.com">
+              <p>メールで問い合わせる</p>
+            </a></button>
+          <p>受付時間 08:30~17:30</p>
+        </div>
+      </nav>
+      <!--×-->
+      <div class="mb_hamburger">
+        <button class="mb_tel"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="currentColor"
+            class="bi bi-telephone" viewBox="0 0 16 16">
+            <path
+              d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+          </svg><a class="headermb-tell" href="tel:090-988-8348">098-988-8348</a></button>
+        <div class="headermb_box">
+          <button class="headermb__hamburger hamburger" id="js-hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!--FV-->
+    <section class="FV">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <div class="fv">
+              <img src="images/cotori/cotori_logo.png" alt="ことり" />
+              <h2>
+                一人ひとりにとっての<br />
+                「働く」意味を考え<br />
+                形にする
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Cotoriの想い-->
+    <section class="vision">
+      <div class="container">
+        <div class="row">
+          <div class="text">
+            <h2>Cotoriの想い</h2>
+            <div class="mb_img">
+              <img class="v_mb_img" src="./images/cotori/vision.png" alt="" />
+            </div>
+            <p>
+              Cotoriでは一般就労や福祉的就労だけが「働く」ことだとは考えていません。収入を得るだけでなく、生産活動を通して自分の住む場所・地域の魅力を発見し、繋がりを大切にし、その地域での役割を担っていくこともまた、心ゆたかな生活を送る上での大切な「働く」だと考えています。<span>一人ひとり働き方や価値観が違っても良い。</span>Cotoriではそんな一人ひとりの価値観や想いを大切にし、多様な「働く」をサポートしていきます。
+            </p>
+          </div>
+          <img class="v_pc_img" src="./images/cotori/vision.png" alt="" />
+        </div>
+      </div>
+    </section>
+    <!--Cotoriとは-->
+    <section class="about">
+      <div class="container">
+        <div class="row">
+          <h2>Cotoriとは</h2>
+          <p>
+            Cotoriは就労継続支援B型、自立訓練（生活訓練）の多機能事業所です。
+          </p>
+          <div class="box">
+            <img src="./images/cotori/about_icon1.png" alt="" />
+            <h4>就労継続支援B型</h4>
+            <p>
+              障がいや年齢、体力などの理由で一般の企業で働くことが難しい方に対して、就労の機会の提供及び生産活動の機会の提供を行うサービスです。就労継続支援B型事業を利用することで働くために必要な知識・能力向上のための訓練を受けることができ、生産活動への対価として「工賃」を受け取ることができます。
+            </p>
+          </div>
+          <div class="box">
+            <img src="./images/cotori/about_icon2.png" alt="" />
+            <h4>自立訓練(生活訓練)</h4>
+            <p>
+              障がいのある人が、地域社会において自立した生活を送れるよう、体調面の管理や社会生活スキル、生活における困りごとの相談など、生活に関する様々な支援を受けられるサービスです。自立訓練（生活訓練）には利用できる期間の定め（原則2年間）があり、その期限内に自身が希望する次のステップ（一般就労、就労系サービス等）に進むことを目的としています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Cotoriの特徴-->
+    <section class="feature">
+      <div class="container">
+        <div class="row">
+          <h2>Cotoriの特徴</h2>
+          <div class="text">
+            <h3>それぞれのペース、ステップに応じた取り組み</h3>
+            <div class="content">
+              <div class="number">
+                <h4>01</h4>
+              </div>
+              <p>
+                Cotoriは「生活訓練」と「就労継続支援B型」の多機能事業所のため、体調面が不安な方、すぐに作業に取り組むことが不安な方でも相談に応じて、それぞれに合ったペースでの取り組みを一緒に考えます。
+              </p>
+            </div>
+          </div>
+          <div class="text">
+            <h3>地域のニーズに応じた地域密着型の生産作業</h3>
+            <div class="content">
+              <div class="number">
+                <h4>02</h4>
+              </div>
+              <p>
+                Cotoriでは、「首里旗頭マースストラップ」「首里Tシャツ」等と、地域ニーズに応じた製品作成に取り組んでいます。地域のイベントや販売会へも参加しており、地域と連携しながら生産作業を実施しています。
+              </p>
+            </div>
+          </div>
+          <div class="text">
+            <h3>専門スタッフによる丁寧な個別支援</h3>
+            <div class="content">
+              <div class="number">
+                <h4>03</h4>
+              </div>
+              <p>
+                Cotoriでは精神保健福祉士などの専門資格を有した職員が在籍しています。「働く」ことだけではなく生活のことや社会制度のことなど、それぞれのニーズに応じて幅広くサポートしています。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--利用例-->
+    <section class="example">
+      <div class="container">
+        <h2>利用例</h2>
+        <div class="row">
+          <div class="text_right">
+            <div class="text">
+              <img class="mb_img" src="./images/cotori/example1.png" alt="">
+              <h3>01</h3>
+              <h4>自宅以外でも<br class="d-block d-lg-none">過ごせる場所が欲しい</h4>
+              <p>
+                生活を送る上で、自宅で毎日同じような日々を過ごすことに不安感や物足りなさを感じている方も多いかと思います。Cotoriを利用することで他者とコミュニケーションをとり、作業活動に取り組むことで日々の生活に充実感や良い刺激を味わうことで、心身の健康維持を図ることができます。
+              </p>
+            </div>
+          </div>
+          <div class="text_left">
+            <div class="text">
+              <img class="mb_img" src="./images/cotori/example2.png" alt="">
+              <h3>02</h3>
+              <h4>生活のことや体調のことを<br class="d-block d-lg-none">気軽に相談したい</h4>
+              <p>
+                病院などでは中々時間をとって生活の相談や解決方法を考えることが難しくて困っているという方も多いかと思います。Cotoriには精神保健福祉士等の「制度」のことや「生活」のことなど、「相談」に精通したスタッフが在籍しているため、作業活動、生産活動に取り組みながら、そのような生活上の困りごとについて、解決方法を一緒に考えることができます。
+              </p>
+            </div>
+          </div>
+          <div class="text_right">
+            <div class="text">
+              <img class="mb_img" src="./images/cotori/example3.png" alt="">
+              <div>
+                <h3>03</h3>
+                <h4>モノづくりや自分の好きなことに<br>集中して取り組みたい</h4>
+              </div>
+              <p>
+                Cotoriでは主に「まーすストラップ」等のモノづくり作業が中心となっています。また、生産活動とは別に、生活訓練の利用などを通して自身でやってみたい作業や活動、作ってみたいモノ作りについても事業所内で取り組むことが可能です（工賃支給については要相談）。それぞれが関心のある作業や取り組み内容などを是非お気軽にご相談ください。
+              </p>
+            </div>
+          </div>
+          <div class="text_left">
+            <div class="text">
+              <img class="mb_img" src="./images/cotori/example4.png" alt="">
+              <h3>04</h3>
+              <h4>将来的に働きたいと思っている<br class="d-block d-lg-none">けど自信がない</h4>
+              <p>
+                将来的には働きたいと思っているが、体調の面、体力の面などで働けるか自信がないという相談も多く聞かれています。Cotoriでは一人一人に合った体力や体調に応じて作業に取り組めることを保証しています。将来的に一般の仕事に就きたい方にとっての「ファーストステップ」の場としてCotoriをご活用ください。
+              </p>
+            </div>
+          </div>
+        </div>
+        <img class="cotori" src="./images/cotori/cotori_icon.png" alt="">
+        <div class="box">
+          <div class="end_text">
+            <p>Cotoriを利用する皆さんの背景やニーズは十人十色です。通所する場所を探している方や関心がある方は、ご自身の希望や想いを教えていただくだけでも構いませんので、まずはお気軽にCotoriにお問い合わせください。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--プログラム-->
+    <section class="program">
+      <div class="container">
+        <div class="row">
+          <div class="box">
+            <h2>プログラム</h2>
+            <h4>
+              自分がやってみたいこと<br class="d-block d-md-none"><span>、</span>やるべきことを<br class="d-none d-md-block">安心できる場所で<br
+                class="d-block d-md-none">自分のペースで取り組んでみる</h4>
+            <div class="text">
+              <h5>
+                ・就労継続支援B型
+              </h5>
+              <p>生産活動への取り組みが中心のプログラムです。自身の体調面などの状況に応じて取り組み内容を変更することや、午前のみの作業参加など柔軟な参加が可能です。</p>
+            </div>
+            <div class="text">
+              <h5>・自立訓練（生活訓練）</h5>
+              <p>
+                個別面談や個人活動などを通して、生活のことや体調のことなどを相談しながら自分がやってみたいこと等を一緒に考えていきます。生産活動への参加も可能なので、個人活動などと組み合わせながら自身のペースでステップアップを目指すことができます。
+              </p>
+            </div>
+          </div>
+          <div class="plans">
+            <div class="plan t1">
+              <p class="time">8:30</p>
+              <div class="todo">
+                <p>送迎</p>
+              </div>
+            </div>
+            <div class="plan t2">
+              <p class="time">9:50</p>
+              <div class="todo">
+                <p>ミーティング</p>
+              </div>
+            </div>
+            <div class="plan t3">
+              <p class="time">10:00</p>
+              <div class="todo">
+                <p>
+                  午前プログラム<br>
+                  <span>(生産活動、個人活動等)</span>
+                </p>
+              </div>
+            </div>
+            <div class="plan t4">
+              <p class="time">12:00</p>
+              <div class="todo">
+                <p>
+                  昼食・休憩
+                </p>
+              </div>
+            </div>
+            <div class="plan t5">
+              <p class="time">12:30</p>
+              <div class="todo">
+                <p>
+                  午前のみ利用の方送迎
+                </p>
+              </div>
+            </div>
+            <div class="plan t6">
+              <p class="time">13:00</p>
+              <div class="todo">
+                <p>午後プログラム<br>
+                  <span>(生産活動、個人活動等)</span>
+                </p>
+              </div>
+            </div>
+            <div class="plan t7">
+              <p class="time">15:00</p>
+              <div class="todo">
+                <p>送迎</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--販売リンク-->
+    <section class="market">
+      <div class="container">
+        <h2>商品紹介</h2>
+        <div>
+          <img class="market_pc" src="./images/cotori/pc_goods-sale.png" alt="" />
+          <div class="box">
+            <div class="text">
+              <img class="market_mb" src="./images/cotori/pc_goods-sale.png" alt="">
+              <h4>「伝統の灯火を紡ぐ」</h4>
+              <p class="p">
+                琉球王国時代、祭事や祝い事の綱引きで勇壮に披露されるようになった「旗頭（はたがしら）」。地域の繁栄を願って手作りされ、首里では獅子舞とともに各村で受け継がれています。旗竿の上部に「四隅美縄（ユシミナァー）」と呼ぶ縄を4本結び、旗頭がバランスを失い倒れそうになると、逆側の綱を引き旗持ちを助けます。そんな風に支え合える社会を想い、首里旗頭まーすストラップ、首里旗頭Tシャツなどの商品を作成しています。
+              </p>
+              <a href="https://kingcotori.base.shop/">
+                <button>
+                  <p>販売リンクへ</p>
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--利用までの流れ-->
+    <section class="use">
+      <div class="container">
+        <h2>利用までの流れ</h2>
+        <div class="row">
+          <div class="task">
+            <h3>01</h3>
+            <h4>問い合わせ</h4>
+          </div>
+          <div class="task">
+            <h3>02</h3>
+            <h4>見学</h4>
+          </div>
+          <div class="task">
+            <h3>03</h3>
+            <h4>体験</h4>
+          </div>
+          <div class="task">
+            <h3>04</h3>
+            <h4>利用手続き</h4>
+          </div>
+          <div class="task">
+            <h3>05</h3>
+            <h4>利用開始</h4>
+          </div>
+        </div>
+        <p>
+          ※利用開始には相談支援事業所による「サービス等利用計画」の作成が必要となります。
+        </p>
+      </div>
+    </section>
+    <!--問合せ-->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="row">
+          <div class="text_box col-md-5 col-xl-4">
+            <h3>見学・体験を希望される方へ</h3>
+            <p>
+              ご希望に応じて相談いたしますので<br>まずはお気軽にお問い合わせください
+            </p>
+          </div>
+          <div class="deta_box col-md-5 col-xl-6">
+            <img src="images/cotori/cotori_logo.png" alt="ことり" />
+            <div class="details">
+              <div class="deta">
+                <a class="footer_tell" href="tel:098-988-8348">
+                  <button>
+                    <p>098-988-8348</p>
+                  </button>
+                </a>
+                <p>受付時間 08:30~17:30</p>
+              </div>
+              <div class="deta">
+                <a href="mailto:king.cotori8348@gmail.com"><button>
+                    <p>メールで問い合わせる</p>
+                  </button></a>
+                <p>受付時間 08:30~17:30</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="box">
+          <a href="https://kingkong.okinawa/index.html">
+            <img src="images/cotori/kingkong_logo.png" class="footer_logo" alt="キングコング">
+          </a>
+        </div>
+        <div class="box">
+          <h1>合同会社キングコング</h1>
+          <div class="company">
+            <div class="gorillainfo">
+              <div class="gorilla">
+                <h2>GoRiLla</h2>
+                <a
+                  href="https://www.facebook.com/p/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%82%B0-%E3%82%B4%E3%83%AA%E3%83%A9-100069968546055/">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path fill="#696969"
+                      d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95" />
+                  </svg> </a>
+                <a href="https://www.instagram.com/gorilla.kingkong/">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path fill="#696969"
+                      d="M13.028 2c1.125.003 1.696.009 2.189.023l.194.007c.224.008.445.018.712.03c1.064.05 1.79.218 2.427.465c.66.254 1.216.598 1.772 1.153a4.9 4.9 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428c.012.266.022.487.03.712l.006.194c.015.492.021 1.063.023 2.188l.001.746v1.31a79 79 0 0 1-.023 2.188l-.006.194c-.008.225-.018.446-.03.712c-.05 1.065-.22 1.79-.466 2.428a4.9 4.9 0 0 1-1.153 1.772a4.9 4.9 0 0 1-1.772 1.153c-.637.247-1.363.415-2.427.465l-.712.03l-.194.006c-.493.014-1.064.021-2.189.023l-.746.001h-1.309a78 78 0 0 1-2.189-.023l-.194-.006a63 63 0 0 1-.712-.031c-1.064-.05-1.79-.218-2.428-.465a4.9 4.9 0 0 1-1.771-1.153a4.9 4.9 0 0 1-1.154-1.772c-.247-.637-.415-1.363-.465-2.428l-.03-.712l-.005-.194A79 79 0 0 1 2 13.028v-2.056a79 79 0 0 1 .022-2.188l.007-.194c.008-.225.018-.446.03-.712c.05-1.065.218-1.79.465-2.428A4.9 4.9 0 0 1 3.68 3.678a4.9 4.9 0 0 1 1.77-1.153c.638-.247 1.363-.415 2.428-.465c.266-.012.488-.022.712-.03l.194-.006a79 79 0 0 1 2.188-.023zM12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10m0 2a3 3 0 1 1 .001 6a3 3 0 0 1 0-6m5.25-3.5a1.25 1.25 0 0 0 0 2.5a1.25 1.25 0 0 0 0-2.5" />
+                  </svg> </a>
+              </div>
+              <a href="https://g.co/kgs/6CzuLF3">
+                <p>沖縄県那覇市首里石嶺町4-199-2F</p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                  <path fill="#696969"
+                    d="M12 2C7.589 2 4 5.589 4 9.995C3.971 16.44 11.696 21.784 12 22c0 0 8.029-5.56 8-12c0-4.411-3.589-8-8-8m0 12c-2.21 0-4-1.79-4-4s1.79-4 4-4s4 1.79 4 4s-1.79 4-4 4" />
+                </svg>
+              </a>
+              <a class="footer_tell" href="tel:098-917-1221">
+                <p>TEL 098-917-1221</p>
+              </a>
+              <p>FAX 098-917-1222</p>
+              <a href="mailto:king.gorilla1221@gmail.com">
+                <p class="d-flex align-items-center"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                    fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                    <path
+                      d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                  </svg>king.gorilla1221@gmail.com</p>
+              </a>
+            </div>
+            <div class="divider"></div>
+            <div class="cotoriinfo">
+              <div class="cotori">
+                <h2>Cotori</h2>
+                <a href="https://www.instagram.com/kingkong.cotori/">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path fill="#696969"
+                      d="M13.028 2c1.125.003 1.696.009 2.189.023l.194.007c.224.008.445.018.712.03c1.064.05 1.79.218 2.427.465c.66.254 1.216.598 1.772 1.153a4.9 4.9 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428c.012.266.022.487.03.712l.006.194c.015.492.021 1.063.023 2.188l.001.746v1.31a79 79 0 0 1-.023 2.188l-.006.194c-.008.225-.018.446-.03.712c-.05 1.065-.22 1.79-.466 2.428a4.9 4.9 0 0 1-1.153 1.772a4.9 4.9 0 0 1-1.772 1.153c-.637.247-1.363.415-2.427.465l-.712.03l-.194.006c-.493.014-1.064.021-2.189.023l-.746.001h-1.309a78 78 0 0 1-2.189-.023l-.194-.006a63 63 0 0 1-.712-.031c-1.064-.05-1.79-.218-2.428-.465a4.9 4.9 0 0 1-1.771-1.153a4.9 4.9 0 0 1-1.154-1.772c-.247-.637-.415-1.363-.465-2.428l-.03-.712l-.005-.194A79 79 0 0 1 2 13.028v-2.056a79 79 0 0 1 .022-2.188l.007-.194c.008-.225.018-.446.03-.712c.05-1.065.218-1.79.465-2.428A4.9 4.9 0 0 1 3.68 3.678a4.9 4.9 0 0 1 1.77-1.153c.638-.247 1.363-.415 2.428-.465c.266-.012.488-.022.712-.03l.194-.006a79 79 0 0 1 2.188-.023zM12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10m0 2a3 3 0 1 1 .001 6a3 3 0 0 1 0-6m5.25-3.5a1.25 1.25 0 0 0 0 2.5a1.25 1.25 0 0 0 0-2.5" />
+                  </svg> </a>
+              </div>
+              <a href="https://maps.app.goo.gl/TazPuJ7FFEV2bJuJA">
+                <p>沖縄県浦添市勢理客2-23-5</p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                  <path fill="#696969"
+                    d="M12 2C7.589 2 4 5.589 4 9.995C3.971 16.44 11.696 21.784 12 22c0 0 8.029-5.56 8-12c0-4.411-3.589-8-8-8m0 12c-2.21 0-4-1.79-4-4s1.79-4 4-4s4 1.79 4 4s-1.79 4-4 4" />
+                </svg>
+              </a>
+              <a class="footer_tell" href="tel:098-988-8348">
+                <p>TEL 098-988-8348</p>
+              </a>
+              <a href="mailto:king.cotori8348@gmail.com">
+                <p class="d-flex align-items-center"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                    fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                    <path
+                      d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                  </svg>king.cotori8348@gmail.com</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">2022 KINGKONG LCC</p>
+    </div>
+  </footer>
+  <!--bootstrap5.3-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
